@@ -83,5 +83,3 @@ Did it help you understand an algorithm? Is something confusing, or is there an 
 Made with care by **[Priyanka Pedduri](https://github.com/priya-ka-4)** · [Play Hello, Algorithm](https://hello-algorithm.netlify.app)
 
 </div>
-
-<!-- Hello, Algorithm: https://hello-algorithm.netlify.app -->
